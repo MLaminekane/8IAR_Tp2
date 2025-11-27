@@ -1,0 +1,39 @@
+# Environment variables - CRITICAL!
+.env
+*.env
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+venv_8iar/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.__pycache__
+.anaconda_projects
+
+# IDE
+.vscode/
+.idea/
+.virtual_documents
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Project outputs
+results_comparison.json
+*.log
+*.tmp
+*.bak
